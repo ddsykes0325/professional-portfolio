@@ -1,0 +1,7 @@
+index.html: 412 words
+about.html: 515 words
+education.html: 628 words
+projects.html: 792 words
+experience.html: 499 words
+commentary.html: 516 words
+Total: 3362 words
