@@ -3,7 +3,7 @@
 /* About page portrait */
 .about-hero{display:flex;align-items:center;justify-content:space-between;gap:32px}
 .about-heading{flex:1;min-width:0}
-.profile-portrait{flex:0 0 auto;width:212px;max-width:100%;margin:0;padding:8px}
+.profile-portrait{flex:0 0 auto;width:288px;max-width:100%;margin:0;padding:8px}
 .profile-portrait img{height:auto;max-height:none;object-fit:contain;aspect-ratio:2048/1365}
 .profile-portrait figcaption{text-align:center;font-size:.72rem;line-height:1.35}
-@media(max-width:600px){.about-hero{flex-direction:column;align-items:flex-start;gap:18px}.profile-portrait{width:180px}}
+@media(max-width:600px){.about-hero{flex-direction:column;align-items:flex-start;gap:18px}.profile-portrait{width:230px}}
